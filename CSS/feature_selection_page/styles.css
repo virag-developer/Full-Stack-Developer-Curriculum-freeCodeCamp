@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  height: 100vh;
+}
+
+.feature-card-container {
+  background-color: rgb(56, 78, 78);
+  max-width: 500px;
+  margin: 50px auto;
+  border-radius: 10px;
+  padding: 40px;
+}
+
+label {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 40px;
+  display: block;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  border: 2px solid rgb(43, 51, 49);
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  border-radius: 5px;
+  vertical-align: middle;
+  margin: 10px;
+}
+
+input[type="checkbox"]:checked {
+  background-color: rgb(156, 190, 190);
+  border-color: rgb(22, 33, 33);
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✓";
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: rgb(22, 33, 33);
+}
